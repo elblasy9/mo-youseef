@@ -521,7 +521,7 @@
             </div>
         </div>
 
-        <div class="lesson-card">
+           <div class="lesson-card">
             <div class="lesson-header" onclick="toggleLesson('l6')">
                 <h3>6. الهيدروكربونات الحلقية (الأليفاتية المشبعة)</h3>
                 <i class="fas fa-plus"></i>
@@ -531,7 +531,7 @@
                     <h4>الاستقرار:</h4>
                     <p>⚙️ سيتوفر قريب
 
-               <div class="lesson-card">
+<div class="lesson-card">
             <div class="lesson-header" onclick="toggleLesson('l7')">
                 <h3>7. البنزين العطري (C6H6)</h3>
                 <i class="fas fa-plus"></i>
